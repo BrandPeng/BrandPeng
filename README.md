@@ -23,14 +23,6 @@
   <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,redis,sqlite" />
 </p>
 
-**Agent & LLM**
-
-LangChain | LangGraph | LangFlow | MCP | MemOS | vLLM
-
-**Retrieval & Memory**
-
-RAG | Elasticsearch | Neo4j | Milvus | Qdrant
-
 ## `03` / GitHub activity
 
 <p align="center">
