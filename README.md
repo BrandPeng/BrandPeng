@@ -9,15 +9,17 @@
 
 ## `01` / Research interests
 
-Network Intrusion Detection | LLM Agents | Agent Memory | RAG
+<p align="center">
+  Network Intrusion Detection | LLM Agents | Agent Memory | RAG
+</p>
 
 ## `02` / Tech stack
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,pytorch,fastapi,elasticsearch,mysql" />
 </p>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,redis,sqlite" />
 </p>
 
@@ -31,13 +33,16 @@ RAG | Elasticsearch | Neo4j | Milvus | Qdrant
 
 ## `03` / GitHub activity
 
-<!-- <p align="center"> -->
+<p align="center">
   <a href="https://github.com/BrandPeng?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
       <img align="top" width="400" src="./profile/stats.svg" alt="GitHub activity" />
     </picture>
   </a>
+</p>
+
+<!-- <p align="center"> -->
   <!-- <a href="https://github.com/BrandPeng?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
