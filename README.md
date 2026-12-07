@@ -7,10 +7,6 @@
   <a href="mailto:1343317641@qq.com">Email</a>
 </p>
 
-<p align="center">
-  M.Eng. Student at Shanghai University
-</p>
-
 ## `01` / Research interests
 
 Network Intrusion Detection | LLM Agents | Agent Memory | RAG
