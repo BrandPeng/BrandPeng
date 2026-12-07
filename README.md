@@ -39,24 +39,24 @@ RAG | Elasticsearch | Neo4j | Milvus | Qdrant
 
 ## `03` / GitHub activity
 
-<p align="center">
+<!-- <p align="center"> -->
   <a href="https://github.com/BrandPeng?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
       <img align="top" width="400" src="./profile/stats.svg" alt="GitHub activity" />
     </picture>
   </a>
-  <a href="https://github.com/BrandPeng?tab=repositories">
+  <!-- <a href="https://github.com/BrandPeng?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
       <img align="top" width="308" src="./profile/top-langs.svg" alt="Repository languages" />
     </picture>
-  </a>
-</p>
+  </a> -->
+<!-- </p> -->
 
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
     <img src="./profile/snake.svg" width="880" alt="Contribution snake animation" />
   </picture>
-</p>
+</p> -->
