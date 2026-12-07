@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  M.Eng. Student at Shanghai University of Engineering Science
+  M.Eng. Student at Shanghai University
 </p>
 
 ## `01` / Research interests
