@@ -17,29 +17,46 @@ Network Intrusion Detection | LLM Agents | Agent Memory | RAG
 
 ## `02` / Tech stack
 
-**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,pytorch,fastapi" />
+</p>
 
-Python · Java · SQL
+<p>
+  <img src="https://skillicons.dev/icons?i=elasticsearch,mysql,redis,sqlite" />
+</p>
 
-**LLM & Agent**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git" />
+</p>
 
-LangChain · LangGraph · LangFlow · MCP · MemOS · vLLM
+**Agent & LLM**
 
-**Retrieval & Databases**
+LangChain | LangGraph | LangFlow | MCP | MemOS | vLLM
 
-Elasticsearch · Neo4j · Milvus · Qdrant · MySQL · Redis
+**Retrieval & Memory**
 
-**Backend & Infrastructure**
-
-FastAPI · RabbitMQ · Docker · Kubernetes · Git · Linux
-
-**Deep Learning**
-
-PyTorch · CNN · Transformer · Vision Transformer
+RAG | Elasticsearch | Neo4j | Milvus | Qdrant
 
 ## `03` / GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=BrandPeng&show_icons=true&hide_border=true&theme=transparent" />
-  <img width="37%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrandPeng&layout=compact&hide_border=true&theme=transparent" />
+  <a href="https://github.com/BrandPeng?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+      <img align="top" width="400" src="./profile/stats.svg" alt="GitHub activity" />
+    </picture>
+  </a>
+  <a href="https://github.com/BrandPeng?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+      <img align="top" width="308" src="./profile/top-langs.svg" alt="Repository languages" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <img src="./profile/snake.svg" width="880" alt="Contribution snake animation" />
+  </picture>
 </p>
