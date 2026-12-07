@@ -7,13 +7,7 @@
   <a href="mailto:1343317641@qq.com">Email</a>
 </p>
 
-## `01` / Research interests
-
-<p align="center">
-  Network Intrusion Detection | LLM Agents | Agent Memory | RAG
-</p>
-
-## `02` / Tech stack
+## `01` / Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,pytorch,fastapi,elasticsearch,mysql" />
@@ -23,7 +17,7 @@
   <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,redis,sqlite" />
 </p>
 
-## `03` / GitHub activity
+## `02` / GitHub activity
 
 <p align="center">
   <a href="https://github.com/BrandPeng?tab=repositories">
