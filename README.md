@@ -14,15 +14,11 @@ Network Intrusion Detection | LLM Agents | Agent Memory | RAG
 ## `02` / Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,pytorch,fastapi" />
+  <img src="https://skillicons.dev/icons?i=python,java,pytorch,fastapi,elasticsearch,mysql" />
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=elasticsearch,mysql,redis,sqlite" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,redis,sqlite" />
 </p>
 
 **Agent & LLM**
