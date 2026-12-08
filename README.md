@@ -1,11 +1,6 @@
 
 <h1 align="center">Haidong Peng</h1>
 
-<p align="center">
-  <a href="https://brandpeng.github.io/">Website</a> ·
-  <a href="https://dblp.org/pid/421/1123.html">DBLP</a> ·
-  <a href="mailto:1343317641@qq.com">Email</a>
-</p>
 
 ## `01` / Tech stack
 
